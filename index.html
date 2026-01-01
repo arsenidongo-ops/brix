@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Site de vente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BANNIÈRE -->
+<section class="banner" id="banner">
+    <h1>Bienvenue</h1>
+    <button onclick="goInscription()">Accéder au site</button>
+</section>
+
+<!-- INSCRIPTION -->
+<section class="card hidden" id="inscription">
+    <h2>Inscription</h2>
+    <input type="text" id="nom" placeholder="Nom">
+    <input type="email" id="mail" placeholder="Adresse mail">
+    <button onclick="sendCode()">Inscription</button>
+    <p class="error" id="err1"></p>
+</section>
+
+<!-- CHARGEMENT -->
+<section class="card hidden" id="loading">
+    <div class="loader"></div>
+    <p>Chargement... veuillez patienter 15 secondes</p>
+</section>
+
+<!-- VÉRIFICATION -->
+<section class="card hidden" id="verification">
+    <h2>Code de vérification</h2>
+    <input type="number" id="code" placeholder="Entrez le code">
+    <button onclick="checkCode()">Vérifier</button>
+    <p class="error" id="err2"></p>
+</section>
+
+<!-- QUESTIONS -->
+<section class="card hidden" id="questions">
+    <h2>Informations</h2>
+    <input type="number" placeholder="Âge">
+    <input type="text" placeholder="Nom">
+    <input type="text" placeholder="Prénom">
+    <input type="text" placeholder="Pays">
+    <input type="text" placeholder="Ville">
+    <button onclick="goShop()">Continuer</button>
+</section>
+
+<!-- BOUTIQUE -->
+<section class="shop hidden" id="shop">
+    <h2>Boutique</h2>
+
+    <div class="item" onclick="showMsg('Lunette photochromique')">Lunette photochromique</div>
+    <div class="item" onclick="showMsg('Vêtement')">Vêtement</div>
+    <div class="item" onclick="showMsg('Smartphone / iPhone')">Smartphone / iPhone</div>
+    <div class="item" onclick="showMsg('Chaussure')">Chaussure</div>
+</section>
+
+<!-- MESSAGE WHATSAPP -->
+<section class="card hidden" id="whatsappMsg">
+    <p>
+        Vous serez redirigez directement sur le numéro whatsapp du vendeur
+        et ce dernier vous enverra les différents choix disponible de l'achat choisi.
+    </p>
+    <button onclick="goWhatsapp()">Accéder au WhatsApp</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
